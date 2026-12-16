@@ -1,0 +1,71 @@
+{
+  "name": "@nirholas/crypto-market-data-mcp",
+  "version": "1.0.1",
+  "description": "MCP server that gives AI assistants live crypto prices, OHLC candles, trending coins, DeFi TVL, yields and stablecoin data from CoinGecko and DeFiLlama. No API keys.",
+  "mcpName": "io.github.nirholas/crypto-market-data",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "crypto-market-data-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist/index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "npm run build && node --test",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "crypto",
+    "cryptocurrency",
+    "market-data",
+    "coingecko",
+    "defillama",
+    "prices",
+    "ohlc",
+    "defi",
+    "tvl",
+    "yields",
+    "stablecoins",
+    "bitcoin",
+    "ethereum",
+    "claude",
+    "ai-agents"
+  ],
+  "homepage": "https://github.com/nirholas/crypto-market-data/tree/main/mcp-server#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/crypto-market-data.git",
+    "directory": "mcp-server"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/crypto-market-data/issues"
+  },
+  "author": "nich <nirholas@users.noreply.github.com>",
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "tsx": "^4.0.0"
+  },
+  "overrides": {
+    "hono@^4": "^4.13.7",
+    "@hono/node-server@^1": "^2.1.3",
+    "ajv@^8": "^8.18.0",
+    "@hono/node-server@>=1.19.10 <2.1.3": "^2.1.3"
+  }
+}

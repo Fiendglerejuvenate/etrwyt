@@ -1,0 +1,59 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.nirholas/crypto-market-data",
+  "title": "Crypto Market Data MCP",
+  "description": "Live crypto prices, OHLC, trending coins, DeFi TVL, yields and stablecoins. No API keys.",
+  "authors": [
+    {
+      "name": "nich",
+      "url": "https://github.com/nirholas"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/nirholas/crypto-market-data",
+    "source": "github"
+  },
+  "version": "1.0.1",
+  "links": {
+    "homepage": "https://crypto-market-data.modelcontextprotocol.name",
+    "bugs": "https://github.com/nirholas/crypto-market-data/issues"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/nirholas/crypto-market-data/main/public/icon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@nirholas/crypto-market-data-mcp",
+      "version": "1.0.1",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "keywords": [
+        "crypto",
+        "market-data",
+        "prices",
+        "ohlcv",
+        "bitcoin",
+        "ethereum",
+        "defi",
+        "tvl",
+        "coingecko",
+        "defillama",
+        "yields",
+        "stablecoins",
+        "mcp",
+        "ai"
+      ],
+      "category": "Market Data"
+    }
+  }
+}

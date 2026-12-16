@@ -1,0 +1,96 @@
+{
+  "name": "crypto-market-data",
+  "version": "0.1.0",
+  "description": "Live cryptocurrency and DeFi market dashboard with data from CoinGecko and DeFiLlama",
+  "author": {
+    "name": "nich",
+    "url": "https://github.com/nirholas"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nirholas/crypto-market-data.git"
+  },
+  "homepage": "https://crypto-market-data.modelcontextprotocol.name/",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build && node scripts/postbuild.mjs",
+    "preview": "vite preview",
+    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 20",
+    "test": "vitest",
+    "test:ui": "vitest --ui",
+    "test:coverage": "vitest --coverage"
+  },
+  "dependencies": {
+    "@icons-pack/react-simple-icons": "^13.16.0",
+    "@monaco-editor/react": "^4.6.0",
+    "@solana/web3.js": "^3.2.1",
+    "@supabase/supabase-js": "^2.120.1",
+    "clsx": "^2.0.0",
+    "ethers": "^6.9.0",
+    "lucide-react": "^0.294.0",
+    "react": "^19.3.1",
+    "react-dom": "^18.2.0",
+    "react-live": "^4.1.8",
+    "react-router-dom": "^7.18.7",
+    "tailwind-merge": "^3.7.3",
+    "viem": "^2.58.13",
+    "zustand": "^4.4.7"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^14.1.2",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^18.2.17",
+    "@typescript-eslint/eslint-plugin": "^8.76.0",
+    "@typescript-eslint/parser": "^8.75.0",
+    "@vitejs/plugin-react": "^4.2.1",
+    "@vitest/ui": "^5.1.2",
+    "autoprefixer": "^10.7.1",
+    "eslint": "^8.55.0",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "jsdom": "^23.0.1",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^3.3.6",
+    "typescript": "^5.2.2",
+    "vite": "^7.3.8",
+    "vitest": "^5.1.2"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "crypto",
+    "cryptocurrency",
+    "defi",
+    "market-data",
+    "dashboard",
+    "coingecko",
+    "defillama",
+    "tvl",
+    "yields",
+    "mcp",
+    "react",
+    "vite"
+  ],
+  "overrides": {
+    "glob": "^14.0.6",
+    "minimatch@^9": "^11.0.1",
+    "dompurify@^3": "^3.4.17",
+    "@vitest/mocker@^4": "^4.1.12",
+    "form-data@^4": "^4.0.6",
+    "@babel/core@^7": "^7.29.6",
+    "ws@^8": "^8.21.0",
+    "ws@^7": "^7.5.11",
+    "uuid@^8": "^11.1.1",
+    "minimatch@^3": "^3.1.3",
+    "bn.js@^5": "^5.2.3",
+    "jayson@^4": "^5.0.0"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/crypto-market-data/issues"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20.19"
+  }
+}
